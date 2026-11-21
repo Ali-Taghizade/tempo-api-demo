@@ -98,7 +98,7 @@ tests/                 # pytest suite covering every scenario
 
 ## Demo video
 
-YouTube: <[DEMO_VIDEO_LINK](https://www.youtube.com/watch?v=Zy07q0s3D4c)>
+YouTube: <[DEMO_VIDEO_LINK](https://www.youtube.com/watch?v=ER2Gk8FK5KI)>
 
 ## Team and contributions
 
